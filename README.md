@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/bitpip-privacy-banner.svg">
+    <img src="./assets/readme/bitpip-privacy-banner-animated.svg" width="100%" alt="Bitpip — Kevin Cusnir's private companion app">
+  </picture>
+</p>
+
 # Bitpip · privacy pages
 
 Public home, privacy policy and terms for **Bitpip**, Kevin Cusnir's private local companion app.
