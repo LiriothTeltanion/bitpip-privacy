@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/bitpip-privacy-banner.svg">
-    <img src="./assets/readme/bitpip-privacy-banner-animated.svg" width="100%" alt="Bitpip — Kevin Cusnir's private companion app">
+    <img src="./assets/readme/bitpip-privacy-banner-animated.svg" width="100%" alt="Bitpip banner: the companion's glass bubbles inside a privacy shield, with Google Calendar and Gmail marked read-only and tabs for Home, Privacy and Terms">
   </picture>
 </p>
 
