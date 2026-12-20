@@ -14,6 +14,21 @@ They exist so Bitpip's Google OAuth client can run in production with read-only 
 - Privacy: https://liriothteltanion.github.io/bitpip-privacy/privacy.html
 - Terms: https://liriothteltanion.github.io/bitpip-privacy/terms.html
 
+## Screenshots
+
+Captured from the live GitHub Pages site on 2026-12-20 (desktop at 1280 px, phone at 390 px).
+
+| Home · desktop | Home · phone |
+|---|---|
+| <img src="./docs/screenshots/2026-12-20/home-desktop.jpg" width="560" alt="Bitpip home page: a short Spanish and English description of the private local companion and its read-only use of Google data, with Home, Privacy and Terms links"> | <img src="./docs/screenshots/2026-12-20/home-mobile.jpg" width="220" alt="Bitpip home page on a phone, the same bilingual card in a single column"> |
+
+<details>
+<summary>Privacy policy page</summary>
+
+<img src="./docs/screenshots/2026-12-20/privacy-desktop.jpg" width="560" alt="Bitpip privacy policy in Spanish and English: effective date, what Bitpip is, the read-only Calendar and Gmail scopes and how the data is used">
+
+</details>
+
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 ---
