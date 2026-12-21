@@ -29,6 +29,17 @@ Captured from the live GitHub Pages site on 2026-12-20 (desktop at 1280 px, phon
 
 </details>
 
+<details>
+<summary>Terms of service · desktop and phone · 21 December 2026</summary>
+
+[View the public terms](https://liriothteltanion.github.io/bitpip-privacy/terms.html). These captures show the published bilingual page at 1280 and 390 pixels. The private companion is outside this site.
+
+| Desktop | Phone |
+| --- | --- |
+| <img src="./docs/screenshots/2026-12-21/terms.jpg" width="560" alt="The published Bitpip terms with Spanish and English paragraphs and a link to the privacy policy"> | <img src="./docs/screenshots/2026-12-21/terms-mobile.jpg" width="220" alt="The same two paragraphs and navigation links on a narrow screen"> |
+
+</details>
+
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 ---
