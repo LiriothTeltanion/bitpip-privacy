@@ -1,0 +1,53 @@
+name: Auto-merge when ready
+
+# The owner's pull requests merge on their own once they are ready for review
+# and every required check has passed. A draft is the brake: turning a pull
+# request back into a draft disarms it.
+#
+# This workflow only ARMS auto-merge. If a required check fails, GitHub merges
+# nothing: this file cannot skip a quality gate.
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review, converted_to_draft]
+
+permissions:
+  contents: write
+  pull-requests: write
+  pages: write
+
+jobs:
+  auto-merge:
+    name: Arm auto-merge for ready pull requests
+    if: >-
+      github.repository_owner == 'LiriothTeltanion'
+      && github.event.pull_request.user.login == 'LiriothTeltanion'
+      && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PR_URL: ${{ github.event.pull_request.html_url }}
+      GH_TOKEN: ${{ secrets.AUTO_MERGE_TOKEN || secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Arm squash auto-merge
+        if: github.event.action != 'converted_to_draft' && github.event.pull_request.draft == false
+        run: gh pr merge --auto --squash "$PR_URL"
+
+      - name: Disarm auto-merge when the pull request becomes a draft
+        if: github.event.action == 'converted_to_draft' && github.event.pull_request.auto_merge != null
+        run: gh pr merge --disable-auto "$PR_URL"
+
+      # A merge made with GITHUB_TOKEN starts no Pages build, so ask for one.
+      - name: Publish the website after the merge
+        if: github.event.action != 'converted_to_draft' && github.event.pull_request.draft == false
+        run: |
+          for attempt in $(seq 1 60); do
+            state=$(gh pr view "$PR_URL" --json state --jq .state)
+            if [ "$state" = MERGED ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; exit 0; fi
+            if [ "$state" = CLOSED ]; then exit 0; fi
+            sleep 10
+          done
+          echo "::notice::Not merged yet. The website will be published by the next build."
+        env:
+          GH_TOKEN: ${{ github.token }}
