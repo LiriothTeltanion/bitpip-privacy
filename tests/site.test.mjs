@@ -1,4 +1,4 @@
-// node --test tests/   · every page has a title and a language, and every local link leads to a real file
+// node --test tests/site.test.mjs   · every page has a title and a language, and every local link leads to a real file
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
