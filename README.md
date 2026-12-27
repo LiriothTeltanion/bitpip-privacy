@@ -7,6 +7,13 @@
 
 # Bitpip · privacy pages
 
+[![Live](https://img.shields.io/badge/live-privacy%20policy-0e7490?logo=googlechrome&logoColor=white)](https://liriothteltanion.github.io/bitpip-privacy/privacy.html)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/bitpip-privacy?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/bitpip-privacy)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/bitpip-privacy?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/bitpip-privacy/commits/main)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES-be185d?logo=googletranslate&logoColor=white)
+
 Public home, privacy policy and terms for **Bitpip**, Kevin Cusnir's private local companion app.
 They exist so Bitpip's Google OAuth client can run in production with read-only Calendar and Gmail access.
 
