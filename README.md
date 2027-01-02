@@ -17,11 +17,15 @@
 Public home, privacy policy and terms for **Bitpip**, Kevin Cusnir's private local companion app.
 They exist so Bitpip's Google OAuth client can run in production with read-only Calendar and Gmail access.
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/scope-still.svg" /><img src="./assets/readme/sections/scope.svg" width="100%" alt="Two read-only document sources and a privacy shield; a conceptual illustration of the documented Calendar and Gmail scope." /></picture>
+
 - Home: https://liriothteltanion.github.io/bitpip-privacy/
 - Privacy: https://liriothteltanion.github.io/bitpip-privacy/privacy.html
 - Terms: https://liriothteltanion.github.io/bitpip-privacy/terms.html
 
 ## Screenshots
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/pages-still.svg" /><img src="./assets/readme/sections/pages.svg" width="100%" alt="Three public-document cards and a phone; the private companion is not pictured and policy text remains unchanged." /></picture>
 
 Captured from the live GitHub Pages site on 2026-12-20 (desktop at 1280 px, phone at 390 px).
 
